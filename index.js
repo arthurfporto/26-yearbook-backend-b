@@ -8,6 +8,11 @@ app.get('/', (req, res) => {
   res.json({ mensagem: 'Yearbook API está no ar! 🎓' });
 });
 
+// rota GET na raiz — responde com JSON
+app.get('/status', (req, res) => {
+  res.json({ mensagem: 'Yearbook API está no ar! 🎓' });
+});
+
 // inicia o servidor localmente — na Vercel essa parte é pulada
 if (process.env.VERCEL !== '1') {
   app.listen(PORT, () => {
