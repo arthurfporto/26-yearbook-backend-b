@@ -9,8 +9,11 @@ app.get('/', (req, res) => {
 });
 
 // rota GET na raiz — responde com JSON
-app.get('/status', (req, res) => {
-  res.json({ mensagem: 'Yearbook API está no ar! 🎓' });
+app.get("/status", (req, res) => {
+  res.json({
+    status: "ok",
+    timestamp: new Date(),
+  });
 });
 
 // inicia o servidor localmente — na Vercel essa parte é pulada
